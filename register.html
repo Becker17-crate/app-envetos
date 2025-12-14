@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>Registro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-body">
+<div class="auth-card animated">
+<h2 class="title">Crear Cuenta</h2>
+<input id="regName" class="input" placeholder="Nombre completo">
+<input id="regEmail" class="input" placeholder="Correo">
+
+<div class="password-container">
+    <input id="regPass" type="password" placeholder="Contraseña" class="input password-field">
+    <span class="toggle-password" onclick="togglePasswordVisibility('regPass')">
+        <img src="eye-closed.jpg" alt="Mostrar/Ocultar Contraseña">
+    </span> 
+</div>
+
+
+<button class="btn-primary" onclick="register()">Registrarse</button>
+<p class="switch">¿Ya tienes cuenta? <a href="index.html">Inicia sesión</a></p>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

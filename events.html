@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>Eventos</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">   
+<h1>Eventos Disponibles</h1>
+<div>
+<a href="my-events.html" class="btn-link">Mis Inscripciones</a>
+<button onclick="logout()" class="btn-secondary">Cerrar sesión</button>
+</div>
+</header>
+<div class="container"> <div id="filter-controls"> 
+        <input id="searchEvent" class="input filter-input" placeholder="Buscar por nombre o lugar...">
+        
+        <select id="categoryFilter" class="input filter-input">
+            <option value="">Todas las categorías</option>
+            <option value="Concierto">Conciertos</option>
+            <option value="Tech">Tecnología</option>
+            <option value="Gaming">Gaming</option>
+            <option value="Show">Shows</option>
+        </select>
+        
+        <button onclick="clearFilters()" class="btn-secondary">Limpiar filtros</button>
+    </div>
+    <div id="eventList" class="grid"></div> </div>
+
+<div id="modal" class="modal hidden">
+<div class="modal-content">
+<h3>Datos del Cliente</h3>
+<input id="clientName" class="input" placeholder="Nombre completo">
+<input id="clientPhone" class="input" placeholder="Teléfono">
+<button onclick="confirmInscription()" class="btn-primary">Confirmar</button>
+<button onclick="closeModal()" class="btn-secondary">Cancelar</button>
+</div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

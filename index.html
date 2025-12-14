@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+<title>Login - Eventos</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="auth-body">
+<div class="auth-card animated">
+<h2 class="title">Iniciar Sesión</h2>
+<input id="loginEmail" placeholder="Correo" class="input">
+
+<div class="password-container">
+    <input id="loginPass" type="password" placeholder="Contraseña" class="input password-field">
+    <span class="toggle-password" onclick="togglePasswordVisibility('loginPass')">
+        <img src="eye-closed.jpg" alt="Mostrar/Ocultar Contraseña"> 
+    </span>
+</div>
+
+<button class="btn-primary" onclick="login()">Ingresar</button>
+<p class="switch">¿No tienes cuenta? <a href="register.html">Regístrate</a></p>
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
